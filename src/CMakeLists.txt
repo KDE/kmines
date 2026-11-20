@@ -24,6 +24,12 @@ target_sources(kmines PRIVATE
 )
 
 if(APPLE)
+    set_source_files_properties(${KMINES_BUNDLE_THEME_GENERATED} PROPERTIES GENERATED TRUE)
+    set_source_files_properties(${KMINES_BUNDLE_THEME_FILES} PROPERTIES
+        MACOSX_PACKAGE_LOCATION "Resources/themes"
+    )
+    target_sources(kmines PRIVATE ${KMINES_BUNDLE_THEME_FILES})
+    add_dependencies(kmines ${KMINES_BUNDLE_THEME_TARGETS})
     set_target_properties(kmines PROPERTIES
 	    MACOSX_BUNDLE_DISPLAY_NAME "KMines"
 	    MACOSX_BUNDLE_BUNDLE_NAME "KMines"
