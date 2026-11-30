@@ -55,11 +55,12 @@ set_package_properties(KF6DocTools PROPERTIES DESCRIPTION
 
 find_package(KDEGames6 6.0.0 REQUIRED)
 
-if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
-    add_definitions(-DQT_LEAN_HEADERS=2)
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
+else()
+    add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
+    add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
 endif()
-add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
-add_definitions(-DQT_NO_JAVA_STYLE_ITERATORS)
 
 ecm_set_disabled_deprecation_versions(
     QT 6.10.0
