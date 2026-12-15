@@ -127,7 +127,8 @@ void KMinesMainWindow::setupActions()
     KGameDifficultyGUI::init(this);
     connect(KGameDifficulty::global(), &KGameDifficulty::currentLevelChanged, this, &KMinesMainWindow::newGame);
 
-    setupGUI(screen()->availableGeometry().size() * 0.4);
+    const QScreen *currentScreen = screen();
+    setupGUI((currentScreen ? currentScreen->availableGeometry().size() : QSize(1920, 1080)) * 0.4);
 }
 
 void KMinesMainWindow::onMinesCountChanged(int count)
