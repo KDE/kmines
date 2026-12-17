@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmines 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2026-11-22 17:03+0100\n"
 "Last-Translator: Igor Dobrača <igor.dobraca@gmail.com>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -221,7 +221,7 @@ msgstr "Priključak za korištenje KGameRenderera"
 msgid "Mines: 0/0"
 msgstr "Mine: 0/0"
 
-#: mainwindow.cpp:102 mainwindow.cpp:173
+#: mainwindow.cpp:102 mainwindow.cpp:174
 #, kde-format
 msgid "Time: 00:00"
 msgstr "Vrijeme: 00:00"
@@ -231,57 +231,57 @@ msgstr "Vrijeme: 00:00"
 msgid "Custom"
 msgstr "Prilagođeno"
 
-#: mainwindow.cpp:135
+#: mainwindow.cpp:136
 #, kde-format
 msgid "Mines: %1/%2"
 msgstr "Mine: %1/%2"
 
-#: mainwindow.cpp:203
+#: mainwindow.cpp:204
 #, kde-format
 msgid "Reset or start a new game?"
 msgstr "Resetirati ili započeti novu igru?"
 
-#: mainwindow.cpp:204 mainwindow.cpp:226
+#: mainwindow.cpp:205 mainwindow.cpp:227
 #, kde-format
 msgctxt "@title:window"
 msgid "Game Over"
 msgstr "Kraj igre"
 
-#: mainwindow.cpp:205 mainwindow.cpp:227
+#: mainwindow.cpp:206 mainwindow.cpp:228
 #, kde-format
 msgctxt "@action:button"
 msgid "New Game"
 msgstr "Nova igra"
 
-#: mainwindow.cpp:206
+#: mainwindow.cpp:207
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset Game"
 msgstr "Resetiranje igre"
 
-#: mainwindow.cpp:225
+#: mainwindow.cpp:226
 #, kde-format
 msgid "Start a new game?"
 msgstr "Početi novu igru?"
 
-#: mainwindow.cpp:243
+#: mainwindow.cpp:244
 #, kde-format
 msgid "Time: %1"
 msgstr "Vrijeme: %1"
 
-#: mainwindow.cpp:269
+#: mainwindow.cpp:270
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
 msgstr "Opće"
 
-#: mainwindow.cpp:270
+#: mainwindow.cpp:271
 #, kde-format
 msgctxt "@title:tab"
 msgid "Theme"
 msgstr "Tema"
 
-#: mainwindow.cpp:271
+#: mainwindow.cpp:272
 #, kde-format
 msgctxt "@title:tab"
 msgid "Custom Game"

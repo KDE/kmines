@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmines\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 00:57+0000\n"
 "PO-Revision-Date: 2026-09-10 13:24+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -231,7 +231,7 @@ msgstr "Портування на KGameRenderer"
 msgid "Mines: 0/0"
 msgstr "Міни: 0/0"
 
-#: mainwindow.cpp:102 mainwindow.cpp:173
+#: mainwindow.cpp:102 mainwindow.cpp:174
 #, kde-format
 msgid "Time: 00:00"
 msgstr "Час: 00:00"
@@ -241,57 +241,57 @@ msgstr "Час: 00:00"
 msgid "Custom"
 msgstr "Нетиповий"
 
-#: mainwindow.cpp:135
+#: mainwindow.cpp:136
 #, kde-format
 msgid "Mines: %1/%2"
 msgstr "Мін: %1/%2"
 
-#: mainwindow.cpp:203
+#: mainwindow.cpp:204
 #, kde-format
 msgid "Reset or start a new game?"
 msgstr "Скинути чи почати нову гру?"
 
-#: mainwindow.cpp:204 mainwindow.cpp:226
+#: mainwindow.cpp:205 mainwindow.cpp:227
 #, kde-format
 msgctxt "@title:window"
 msgid "Game Over"
 msgstr "Гру завершено"
 
-#: mainwindow.cpp:205 mainwindow.cpp:227
+#: mainwindow.cpp:206 mainwindow.cpp:228
 #, kde-format
 msgctxt "@action:button"
 msgid "New Game"
 msgstr "Нова гра"
 
-#: mainwindow.cpp:206
+#: mainwindow.cpp:207
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset Game"
 msgstr "Відновити початковий стан гри"
 
-#: mainwindow.cpp:225
+#: mainwindow.cpp:226
 #, kde-format
 msgid "Start a new game?"
 msgstr "Розпочати нову гру?"
 
-#: mainwindow.cpp:243
+#: mainwindow.cpp:244
 #, kde-format
 msgid "Time: %1"
 msgstr "Час: %1"
 
-#: mainwindow.cpp:269
+#: mainwindow.cpp:270
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
 msgstr "Загальні"
 
-#: mainwindow.cpp:270
+#: mainwindow.cpp:271
 #, kde-format
 msgctxt "@title:tab"
 msgid "Theme"
 msgstr "Тема"
 
-#: mainwindow.cpp:271
+#: mainwindow.cpp:272
 #, kde-format
 msgctxt "@title:tab"
 msgid "Custom Game"
