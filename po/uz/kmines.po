@@ -54,7 +54,7 @@ msgstr "'?' belgilaridan foydalaniş"
 #: generalopts.ui:24
 #, kde-format
 msgid "Allow KMines reset"
-msgstr "KMinesʼni qayta tiklaşga ruxsat beriş"
+msgstr "KMinesni qayta tiklaşga ruxsat beriş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DisableScoreOnReset)
 #: generalopts.ui:37
@@ -66,7 +66,7 @@ msgstr "Qayta tiklanganda hisobni öçiriş"
 #: generalopts.ui:44
 #, kde-format
 msgid "Explore with left click on number cells"
-msgstr "Raqamli katakçalarni çap bosiş bilan öqiş"
+msgstr "Raqamli katakçalarni çap bosiş bilan oçiş"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: generalopts.ui:53
@@ -215,7 +215,7 @@ msgstr "Brian Croom"
 #: main.cpp:63
 #, kde-format
 msgid "Port to use KGameRenderer"
-msgstr "KGameRendererʼga ötkaziş"
+msgstr "KGameRendererga ötkaziş"
 
 #: mainwindow.cpp:101
 #, kde-format
